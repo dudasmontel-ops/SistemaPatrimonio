@@ -7,7 +7,7 @@ import java.util.ArrayList;
 
 public class PatrimonioDAO {
 
-    // CADASTRAR PATRIMÔNIO
+    
     public void cadastrar(Patrimonio p) throws SQLException {
 
         String sql = "INSERT INTO patrimonios " +
@@ -28,7 +28,7 @@ public class PatrimonioDAO {
         }
     }
 
-    // LISTAR TODOS OS PATRIMÔNIOS
+    
     public ArrayList<Patrimonio> listarTodos() throws SQLException {
 
         ArrayList<Patrimonio> lista = new ArrayList<>();
@@ -59,7 +59,7 @@ public class PatrimonioDAO {
         return lista;
     }
 
-    // ATUALIZAR PATRIMÔNIO
+    
     public void atualizar(Patrimonio p) throws SQLException {
 
         String sql = "UPDATE patrimonios SET " +
@@ -82,7 +82,7 @@ public class PatrimonioDAO {
         }
     }
 
-    // EXCLUIR PATRIMÔNIO
+   
     public void excluir(int id) throws SQLException {
 
         String sql = "DELETE FROM patrimonios WHERE id = ?";

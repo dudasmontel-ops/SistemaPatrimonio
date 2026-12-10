@@ -9,7 +9,6 @@ public class Patrimonio {
     private String situacao;
     private double valor;
 
-    // Construtor
     public Patrimonio(String nome, String categoria,
                       String descricao, String localizacao,
                       String situacao, double valor) {

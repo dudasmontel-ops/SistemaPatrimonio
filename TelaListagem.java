@@ -28,7 +28,7 @@ public class TelaListagem extends JFrame {
         setLayout(new BorderLayout());
         getContentPane().setBackground(FUNDO);
 
-        // CABECALHO
+        
         JPanel cabecalho = new JPanel();
         cabecalho.setLayout(new BoxLayout(cabecalho, BoxLayout.Y_AXIS));
         cabecalho.setBackground(ESCURO);
@@ -50,7 +50,7 @@ public class TelaListagem extends JFrame {
         cabecalho.add(Box.createVerticalStrut(7));
         cabecalho.add(subtitulo);
 
-        // TABELA
+        
         modelo = new DefaultTableModel(
             new Object[]{
                 "ID", "Nome", "Categoria",

@@ -31,7 +31,7 @@ public class TelaCadastro extends JFrame {
         setLayout(new BorderLayout());
         getContentPane().setBackground(FUNDO);
 
-        // CABECALHO
+       
         JPanel cabecalho = new JPanel();
         cabecalho.setLayout(new BoxLayout(cabecalho, BoxLayout.Y_AXIS));
         cabecalho.setBackground(ESCURO);
@@ -53,7 +53,7 @@ public class TelaCadastro extends JFrame {
         cabecalho.add(Box.createVerticalStrut(7));
         cabecalho.add(subtitulo);
 
-        // FORMULARIO
+        
         JPanel formulario = new JPanel(new GridLayout(6, 2, 12, 15));
         formulario.setBackground(BRANCO);
         formulario.setBorder(
@@ -74,7 +74,7 @@ public class TelaCadastro extends JFrame {
         adicionarCampo(formulario, "Situacao:", txtSituacao);
         adicionarCampo(formulario, "Valor (R$):", txtValor);
 
-        // BOTOES
+        
         JButton btnSalvar = criarBotao("Salvar Patrimonio", AZUL);
         JButton btnLimpar = criarBotao("Limpar Campos", new Color(100, 110, 125));
 
